@@ -47,7 +47,7 @@ const PRODUCTS = [
   },
   {
     id: "volador5",
-    comingSoon: true,
+    comingSoon: false,
     name: "Volador 5 Golpes",
     unit: "Unidad",
     price: 8000,
@@ -155,7 +155,7 @@ const PRODUCTS = [
   },
   {
     id: "globos",
-    comingSoon: true,
+    comingSoon: false,
     name: "Globo de los Deseos",
     unit: "Unidad",
     price: 15000,
@@ -166,7 +166,7 @@ const PRODUCTS = [
   },
   {
     id: "gatlingG",
-    comingSoon: true,
+    comingSoon: false,
     name: "Gatling Grande",
     unit: "Unidad",
     price: 180000,
@@ -188,7 +188,7 @@ const PRODUCTS = [
   },
   {
     id: "torta16",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 16 T",
     unit: "Unidad",
     price: 50000,
@@ -199,7 +199,7 @@ const PRODUCTS = [
   },
   {
     id: "torta25",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 25 T",
     unit: "Unidad",
     price: 78000,
@@ -210,7 +210,7 @@ const PRODUCTS = [
   },
   {
     id: "torta36",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 36 T",
     unit: "Unidad",
     price: 105000,
@@ -221,7 +221,7 @@ const PRODUCTS = [
   },
   {
     id: "torta36g",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 36 T",
     note: "Calibre grande",
     unit: "Unidad",
