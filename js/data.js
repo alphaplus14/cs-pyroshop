@@ -258,7 +258,7 @@ const PRODUCTS = [
   },
   {
     id: "torta100",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 100 T",
     unit: "Unidad",
     price: 350000,
@@ -269,7 +269,7 @@ const PRODUCTS = [
   },
   {
     id: "torta200",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 200 T",
     unit: "Unidad",
     price: 665000,
@@ -280,7 +280,7 @@ const PRODUCTS = [
   },
   {
     id: "torta600",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 600 T",
     unit: "Unidad",
     price: 2200000,
