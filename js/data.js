@@ -144,7 +144,7 @@ const PRODUCTS = [
   },
   {
     id: "superblitz",
-    comingSoon: true,
+    comingSoon: false,
     name: "Super Blitz",
     unit: "Unidad",
     price: 8000,
