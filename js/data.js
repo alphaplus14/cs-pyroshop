@@ -57,17 +57,6 @@ const PRODUCTS = [
     tags: [],
   },
   {
-    id: "volador15",
-    comingSoon: true,
-    name: "Volador 15 Golpes",
-    unit: "Unidad",
-    price: 17000,
-    image: IMG + "optimizadas/volador15golpes.webp",
-    category: "voladores",
-    video: "",
-    tags: [],
-  },
-  {
     id: "bengalas15",
     name: "Bengalas 15 T",
     unit: "Unidad",
@@ -89,7 +78,7 @@ const PRODUCTS = [
   },
   {
     id: "krazy",
-    comingSoon: true,
+    comingSoon: false,
     name: "Fuente Krazy",
     unit: "Unidad",
     price: 8000,
@@ -100,7 +89,7 @@ const PRODUCTS = [
   },
   {
     id: "rosita",
-    comingSoon: true,
+    comingSoon: false,
     name: "Rosita",
     unit: "Unidad",
     price: 2500,
@@ -255,7 +244,7 @@ const PRODUCTS = [
   },
   {
     id: "torta50",
-    comingSoon: true,
+    comingSoon: false,
     name: "Torta 50 T",
     note: "Calibre Mediano",
     unit: "Unidad",
